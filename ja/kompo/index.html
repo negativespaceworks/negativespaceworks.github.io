@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v=20261006-copy5">
-  <link rel="stylesheet" href="/kompo/assets/css/product.css?v=20261227">
+  <link rel="stylesheet" href="/kompo/assets/css/product.css?v=20261227-media">
   <script src="/assets/js/lang.js"></script>
 </head>
 <body class="product">
@@ -46,6 +46,19 @@
 
   <main id="top">
     <section class="product-hero" aria-labelledby="hero-title">
+      <div class="product-hero__media">
+        <img src="/kompo/assets/hero/poster.png" alt="" width="1280" height="720">
+        <video
+          class="product-hero__video"
+          muted
+          playsinline
+          preload="none"
+          poster="/kompo/assets/hero/poster.png"
+          data-src="/kompo/assets/hero/preview.mp4"
+          aria-label="Kompo スペクトラムアナライザのプレビュー">
+        </video>
+        <button type="button" class="product-hero__play" data-play-preview>プレビュー再生</button>
+      </div>
       <div class="product-hero__copy">
         <img class="product-hero__icon" src="/assets/img/Kompo-Icon.svg" width="96" height="96" alt="">
         <p class="product-hero__kicker">macOS アプリ · 無料</p>
@@ -54,6 +67,20 @@
         <p class="trust-strip">無料 · macOS 14.4 以降 · Mac App Store で近日公開</p>
         <p class="trust-strip__note">スペクトラム解析は Mac 上で実行。音声の保存や送信はなし。</p>
         <p class="product-hero__availability">Mac App Store で近日公開。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots-heading">
+      <h2 class="section__title" id="screenshots-heading">スクリーンショット</h2>
+      <div class="screenshots">
+        <figure class="screenshot">
+          <img src="/kompo/assets/img/screenshot-ja.png" width="1440" height="900" alt="15 バンドの Orange Panel スペクトラムアナライザ、ドットマトリクスの曲情報、再生操作を表示した Kompo のウインドウ" loading="lazy" decoding="async">
+          <figcaption>15 バンドの Orange Panel に、ドットマトリクスの曲情報と再生操作を表示。</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="/kompo/assets/img/screenshot-spectrum.png" width="1440" height="900" alt="曲情報と再生操作を隠して 15 バンドの Orange Panel スペクトラムアナライザだけを表示した Kompo のウインドウ" loading="lazy" decoding="async">
+          <figcaption>曲情報と再生操作を隠したスペクトラム表示。</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -107,6 +134,7 @@
       <p class="site-footer__copy">© 2026 <a href="/ja/">Negative Space Works</a></p>
     </div>
   </footer>
+  <script src="/kompo/assets/js/site.js"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0f3e736820654952aa6436137511f64e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

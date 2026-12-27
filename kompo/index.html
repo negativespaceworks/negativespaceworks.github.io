@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v=20261006-copy5">
-  <link rel="stylesheet" href="/kompo/assets/css/product.css?v=20261227">
+  <link rel="stylesheet" href="/kompo/assets/css/product.css?v=20261227-media">
   <script src="/assets/js/lang.js"></script>
 </head>
 <body class="product">
@@ -46,6 +46,19 @@
 
   <main id="top">
     <section class="product-hero" aria-labelledby="hero-title">
+      <div class="product-hero__media">
+        <img src="/kompo/assets/hero/poster.png" alt="" width="1280" height="720">
+        <video
+          class="product-hero__video"
+          muted
+          playsinline
+          preload="none"
+          poster="/kompo/assets/hero/poster.png"
+          data-src="/kompo/assets/hero/preview.mp4"
+          aria-label="Kompo spectrum analyzer preview">
+        </video>
+        <button type="button" class="product-hero__play" data-play-preview>Play preview</button>
+      </div>
       <div class="product-hero__copy">
         <img class="product-hero__icon" src="/assets/img/Kompo-Icon.svg" width="96" height="96" alt="">
         <p class="product-hero__kicker">macOS app · free</p>
@@ -54,6 +67,20 @@
         <p class="trust-strip">Free · macOS 14.4+ · Coming soon on the Mac App Store</p>
         <p class="trust-strip__note">Spectrum analysis runs on your Mac. Audio is not saved or sent.</p>
         <p class="product-hero__availability">Coming soon on the Mac App Store.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots-heading">
+      <h2 class="section__title" id="screenshots-heading">Screenshots</h2>
+      <div class="screenshots">
+        <figure class="screenshot">
+          <img src="/kompo/assets/img/screenshot-en.png" width="1440" height="900" alt="Kompo window showing a 15-band Orange Panel spectrum analyzer with dot-matrix track information and playback controls" loading="lazy" decoding="async">
+          <figcaption>15-band Orange Panel with dot-matrix track information and playback controls.</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="/kompo/assets/img/screenshot-spectrum.png" width="1440" height="900" alt="Kompo window showing only the 15-band Orange Panel spectrum analyzer without track information or playback controls" loading="lazy" decoding="async">
+          <figcaption>Spectrum view with track information and playback controls hidden.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -107,6 +134,7 @@
       <p class="site-footer__copy">© 2026 <a href="/">Negative Space Works</a></p>
     </div>
   </footer>
+  <script src="/kompo/assets/js/site.js"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0f3e736820654952aa6436137511f64e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
