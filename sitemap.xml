@@ -38,6 +38,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://negativespace.works/abstrora/"/>
   </url>
   <url>
+    <loc>https://negativespace.works/kompo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://negativespace.works/kompo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://negativespace.works/ja/kompo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://negativespace.works/kompo/"/>
+  </url>
+  <url>
+    <loc>https://negativespace.works/ja/kompo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://negativespace.works/kompo/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://negativespace.works/ja/kompo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://negativespace.works/kompo/"/>
+  </url>
+  <url>
     <loc>https://negativespace.works/support/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://negativespace.works/support/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://negativespace.works/ja/support/"/>

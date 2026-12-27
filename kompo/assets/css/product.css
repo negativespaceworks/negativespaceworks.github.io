@@ -1,0 +1,96 @@
+/* Kompo product page — extends studio void-column chrome */
+
+:root {
+  --color-faint: #555555;
+}
+
+body.product {
+  --col: min(36rem, calc(100% - var(--rail) - 1.25rem));
+}
+
+body.product main {
+  padding-top: var(--space-md);
+}
+
+.product-hero {
+  display: grid;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.product-hero__icon {
+  width: 72px;
+  height: 72px;
+  max-width: none;
+  margin: 0 0 var(--space-md);
+}
+
+.product-hero__kicker {
+  margin: 0 0 var(--space-xs);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+}
+
+.product-hero h1 {
+  margin: 0 0 var(--space-sm);
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.product-hero__lede {
+  margin: 0 0 var(--space-sm);
+  font-size: 1.05rem;
+  color: var(--color-muted);
+}
+
+.trust-strip {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-ink);
+}
+
+.trust-strip__note {
+  margin: 0 0 var(--space-md);
+  font-size: 0.875rem;
+  color: var(--color-faint);
+}
+
+.product-hero__availability {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-ink);
+}
+
+.section__body {
+  margin: 0 0 var(--space-md);
+  color: var(--color-muted);
+}
+
+.section__body + .section__body {
+  margin-top: 0;
+}
+
+.section__body a {
+  text-underline-offset: 0.15em;
+}
+
+.feature-list {
+  margin: 0 0 var(--space-sm);
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.feature-list li + li {
+  margin-top: 0.35rem;
+}
+
+@media (min-width: 720px) {
+  body.product {
+    --col: min(42rem, calc(100% - var(--rail) - 1.25rem));
+  }
+}
