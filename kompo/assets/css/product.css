@@ -74,6 +74,7 @@ body.product main {
   transition: none;
 }
 
+.product-hero.is-fading .product-hero__media img,
 .product-hero.is-fading .product-hero__video {
   opacity: 0;
 }
