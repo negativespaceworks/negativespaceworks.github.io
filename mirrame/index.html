@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v=20261228-grid1">
-  <link rel="stylesheet" href="/mirrame/assets/css/product.css?v=20261229-mirrame1">
+  <link rel="stylesheet" href="/mirrame/assets/css/product.css?v=20261229-media1">
   <script src="/assets/js/lang.js"></script>
 </head>
 <body class="product">
@@ -54,6 +54,34 @@
         <p class="trust-strip">14-day free trial · One-time unlock · macOS 14+</p>
         <p class="trust-strip__note">Mirroring runs on your Mac. Mirrame does not save your screen.</p>
         <p class="product-hero__availability">Coming soon on the Mac App Store.</p>
+      </div>
+      <div class="product-hero__media">
+        <img src="/mirrame/assets/hero/poster.png" alt="" width="1280" height="720">
+        <video
+          class="product-hero__video"
+          muted
+          playsinline
+          preload="none"
+          poster="/mirrame/assets/hero/poster.png"
+          data-src="/mirrame/assets/hero/preview.mp4"
+          aria-label="Mirrame preview showing that only the area inside the frame is shared in Google Meet">
+        </video>
+        <button type="button" class="product-hero__play" data-play-preview>Play preview</button>
+      </div>
+      <p class="product-hero__caption">Only the area inside the frame is shared. Moving or resizing the frame changes what is shared.</p>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots-heading">
+      <h2 class="section__title" id="screenshots-heading">Screenshots</h2>
+      <div class="screenshots">
+        <figure class="screenshot">
+          <img src="/mirrame/assets/img/screenshot.png" width="2400" height="1350" alt="Mac desktop with the Mirrame frame around two documents and a Google Meet window showing only those documents" loading="lazy" decoding="async">
+          <figcaption>Two documents inside the frame, shared in Google Meet. The notes and dashboard outside the frame are not shared.</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="/mirrame/assets/img/screenshot-moved.png" width="2400" height="1350" alt="Mac desktop with the Mirrame frame around a dashboard and a Google Meet window showing that dashboard" loading="lazy" decoding="async">
+          <figcaption>The frame moved onto a dashboard, and the shared view in Google Meet follows.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -131,6 +159,7 @@
       <p class="site-footer__copy">© 2026 <a href="/">Negative Space Works</a></p>
     </div>
   </footer>
+  <script src="/mirrame/assets/js/site.js?v=20261229-media1"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0f3e736820654952aa6436137511f64e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

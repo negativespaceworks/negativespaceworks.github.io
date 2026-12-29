@@ -27,7 +27,7 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css?v=20261228-grid1">
-  <link rel="stylesheet" href="/mirrame/assets/css/product.css?v=20261229-mirrame1">
+  <link rel="stylesheet" href="/mirrame/assets/css/product.css?v=20261229-media1">
   <script src="/assets/js/lang.js"></script>
 </head>
 <body class="product">
@@ -55,6 +55,34 @@
         <p class="trust-strip">14日間の無料試用 · 一度きりのロック解除 · macOS 14 以降</p>
         <p class="trust-strip__note">ミラー処理は Mac 上で実行。Mirrame は画面を保存しない。</p>
         <p class="product-hero__availability">Mac App Store で近日公開。</p>
+      </div>
+      <div class="product-hero__media">
+        <img src="/mirrame/assets/hero/poster.png" alt="" width="1280" height="720">
+        <video
+          class="product-hero__video"
+          muted
+          playsinline
+          preload="none"
+          poster="/mirrame/assets/hero/poster.png"
+          data-src="/mirrame/assets/hero/preview.mp4"
+          aria-label="フレームの内側だけが Google Meet で共有される様子を示す Mirrame のプレビュー">
+        </video>
+        <button type="button" class="product-hero__play" data-play-preview>プレビュー再生</button>
+      </div>
+      <p class="product-hero__caption">共有されるのはフレームの内側だけ。フレームを移動したりサイズを変えたりすると、共有される範囲も変化。</p>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots-heading">
+      <h2 class="section__title" id="screenshots-heading">スクリーンショット</h2>
+      <div class="screenshots">
+        <figure class="screenshot">
+          <img src="/mirrame/assets/img/screenshot.png" width="2400" height="1350" alt="2つの書類を Mirrame のフレームで囲み、Google Meet のウィンドウにその書類だけが映っている Mac のデスクトップ" loading="lazy" decoding="async">
+          <figcaption>フレームの内側の2つの書類を Google Meet で共有。フレームの外のメモとダッシュボードは共有されない。</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="/mirrame/assets/img/screenshot-moved.png" width="2400" height="1350" alt="ダッシュボードを Mirrame のフレームで囲み、Google Meet のウィンドウにそのダッシュボードが映っている Mac のデスクトップ" loading="lazy" decoding="async">
+          <figcaption>フレームをダッシュボードへ移動すると、Google Meet の共有映像も追従。</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -132,6 +160,7 @@
       <p class="site-footer__copy">© 2026 <a href="/ja/">Negative Space Works</a></p>
     </div>
   </footer>
+  <script src="/mirrame/assets/js/site.js?v=20261229-media1"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0f3e736820654952aa6436137511f64e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
