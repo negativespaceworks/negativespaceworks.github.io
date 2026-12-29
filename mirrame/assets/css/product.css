@@ -1,0 +1,239 @@
+/* Mirrame product page — extends studio void-column chrome */
+
+:root {
+  --media-fade: 1.8s;
+  --color-faint: #555555;
+}
+
+body.product {
+  --col: min(36rem, calc(100% - var(--rail) - 1.25rem));
+}
+
+body.product main {
+  padding-top: var(--space-md);
+}
+
+.product-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.product-hero__copy,
+.product-hero__caption {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.product-hero__media {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  background: #111;
+}
+
+.product-hero__play {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 1;
+  margin: 0;
+  padding: 0.45rem 0.75rem;
+  border: 0;
+  background: rgba(17, 17, 17, 0.82);
+  color: #f2f3f5;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.product-hero__play:focus-visible {
+  outline: 2px solid #f2f3f5;
+  outline-offset: 2px;
+}
+
+.product-hero__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 1;
+  transition: opacity var(--media-fade) ease;
+}
+
+.product-hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity var(--media-fade) ease;
+}
+
+.product-hero.is-live:not(.is-fading) .product-hero__video {
+  opacity: 1;
+}
+
+.product-hero.is-instant .product-hero__media img,
+.product-hero.is-instant .product-hero__video {
+  transition: none;
+}
+
+.product-hero.is-fading .product-hero__media img,
+.product-hero.is-fading .product-hero__video {
+  opacity: 0;
+}
+
+.product-hero__caption {
+  margin: -0.75rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-faint);
+}
+
+.product-hero__icon {
+  width: 96px;
+  height: 96px;
+  max-width: none;
+  margin: 0 0 var(--space-md);
+}
+
+.product-hero__kicker {
+  margin: 0 0 var(--space-xs);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-faint);
+}
+
+.product-hero h1 {
+  margin: 0 0 var(--space-sm);
+  max-width: 100%;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.product-hero__reading {
+  margin: -0.35rem 0 var(--space-sm);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  color: var(--color-faint);
+}
+
+.product-hero__lede {
+  margin: 0 0 var(--space-sm);
+  max-width: 36em;
+  font-size: 1.05rem;
+  color: var(--color-muted);
+}
+
+.trust-strip {
+  margin: 0 0 0.35rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-ink);
+}
+
+.trust-strip__note {
+  margin: 0 0 var(--space-md);
+  font-size: 0.875rem;
+  color: var(--color-faint);
+}
+
+.product-hero__availability {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-ink);
+}
+
+.section__body {
+  margin: 0 0 var(--space-md);
+  color: var(--color-muted);
+}
+
+.section__body + .section__body {
+  margin-top: 0;
+}
+
+.section__body a {
+  text-underline-offset: 0.15em;
+}
+
+.feature-list {
+  margin: 0 0 var(--space-sm);
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+}
+
+.feature-list li + li {
+  margin-top: 0.35rem;
+}
+
+.screenshots {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-md);
+}
+
+.screenshot {
+  margin: 0;
+  min-width: 0;
+}
+
+.screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #111;
+}
+
+.screenshot figcaption {
+  margin: 0.55rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-faint);
+}
+
+.reduce-motion .product-hero__video,
+.reduce-motion .product-hero__play {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .product-hero__play {
+    display: none;
+  }
+
+  .product-hero__play.is-needed {
+    display: inline-block;
+  }
+}
+
+.product-hero.is-live .product-hero__play {
+  display: none;
+}
+
+@media (min-width: 720px) {
+  body.product {
+    --col: min(42rem, calc(100% - var(--rail) - 1.25rem));
+  }
+}
+
+@media (min-width: 900px) {
+  .product-hero__media,
+  .screenshots {
+    width: min(64rem, calc(100vw - var(--rail) - var(--void-right)));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-hero__video,
+  .product-hero__play {
+    display: none;
+  }
+}
